@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64/cmake_install.cmake",
+		"C:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64/flutter/cmake_install.cmake",
+		"C:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64/runner/cmake_install.cmake",
+		"C:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64/plugins/app_links/cmake_install.cmake",
+		"C:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64/plugins/url_launcher_windows/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

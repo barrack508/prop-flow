@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\user\OneDrive\Apps\House management\propflow_mobile\build\windows\x64\CMakeFiles\a1dfd8e53fe1a700dcaac3690cdf06f6\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{FB9ABB49-1373-330F-B2B1-FEDB052CF442}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

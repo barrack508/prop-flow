@@ -1,0 +1,10 @@
+^C:\USERS\USER\ONEDRIVE\APPS\HOUSE MANAGEMENT\PROPFLOW_MOBILE\BUILD\WINDOWS\X64\CMAKEFILES\C0E10174D0D03798026D8A24FFF6C2BE\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/user/OneDrive/Apps/House management/propflow_mobile/windows" "-BC:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/user/OneDrive/Apps/House management/propflow_mobile/build/windows/x64/propflow_mobile.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
